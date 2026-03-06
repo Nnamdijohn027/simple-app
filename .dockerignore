@@ -1,0 +1,8 @@
+venv
+__pycache__
+*.pyc
+.git
+.gitignore
+README.md
+
+2e9a22dcd4e7408c88f4088ccc21c2ec
